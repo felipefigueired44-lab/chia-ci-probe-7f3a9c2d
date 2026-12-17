@@ -1,0 +1,16 @@
+name: chia-ci-probe-rust-semi
+on: push
+permissions:
+  contents: read
+  id-token: write
+jobs:
+  call:
+    uses: Chia-Network/build-wheels/.github/workflows/rust.yml@main
+    permissions:
+      contents: read
+      id-token: write
+    with:
+      distribution-name: 'x; echo "::notice title=CHIA_CI_PROBE_7f3a9c2d::SEMI_EXECUTED" >&2; #'
+      import-name: probe
+      version: '0.0.1'
+      only-major-dot-minor: '3.11'

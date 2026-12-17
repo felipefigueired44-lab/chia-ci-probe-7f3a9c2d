@@ -1,0 +1,7 @@
+name: upload-stub
+description: stub for local ./ action reference
+runs:
+  using: composite
+  steps:
+    - run: echo upload-stub-ok
+      shell: bash
