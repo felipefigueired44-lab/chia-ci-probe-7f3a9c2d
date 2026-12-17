@@ -1,16 +1,9 @@
 name: smoke
-on: push
+on: workflow_dispatch
 permissions:
   contents: read
 jobs:
   smoke:
     runs-on: ubuntu-latest
     steps:
-      - name: emit
-        run: |
-          echo "SMOKE_STDERR_smoke123" >&2
-          echo "::notice title=SMOKE_TITLE::SMOKE_ANNOTATION_smoke123" >&2
-          echo '## SMOKE_SUMMARY' >> "$GITHUB_STEP_SUMMARY"
-          echo '```' >> "$GITHUB_STEP_SUMMARY"
-          echo 'SMOKE_SUMMARY_smoke123' >> "$GITHUB_STEP_SUMMARY"
-          echo '```' >> "$GITHUB_STEP_SUMMARY"
+      - run: echo smoke-disabled

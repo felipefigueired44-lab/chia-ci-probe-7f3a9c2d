@@ -1,5 +1,5 @@
 name: chia-ci-probe-rust-dquote
-on: push
+on: workflow_dispatch
 permissions:
   contents: read
   id-token: write
